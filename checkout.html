@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Cart</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+
+  <body class="bg-[url(./assets/images/bg.webp)] bg-cover bg-no-repeat">
+    <nav
+      class="px-10 py-6 items-center w-full flex justify-between gap-2"
+      style="padding: 20px 80px"
+    >
+      <div>
+        <h2
+          class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
+        >
+          LINUSI
+        </h2>
+
+        <p class="libre-bodoni-title text-taupe-600 text-sm">
+          Natural cosmatics
+        </p>
+      </div>
+      <div class="flex justify-between gap-2">
+        <a
+          href="index.html"
+          class="hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+          >Home</a
+        >
+
+        <a class="text-amber-500 libre-bodoni-title text-sm">shop</a>
+      </div>
+      <div class="flex justify-between gap-2">
+        <i
+          class="hover:text-amber-500 active:text-amber-500 fa-solid fa-magnifying-glass text-taupe-600"
+        ></i>
+        <i
+          onclick="goToCart()"
+          class="hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
+        ></i>
+      </div>
+    </nav>
+
+    <div style="padding: 48px 88px" class="grid lg:grid-cols-2 gap-4">
+      <form>
+        <div class="border-b border-taupe-600/10 pb-12">
+          <h2 class="text-base/7 font-semibold text-taupe-600">
+            Personal Information
+          </h2>
+
+          <div class="mt-10 grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-6">
+            <div class="sm:col-span-3">
+              <label
+                for="first-name"
+                class="block text-sm/6 font-medium text-taupe-600"
+                >First name</label
+              >
+              <div class="mt-2">
+                <input
+                  id="first-name"
+                  type="text"
+                  name="first-name"
+                  autocomplete="given-name"
+                  class="block w-full rounded-md bg-taupe-600/5 px-3 py-1.5 text-base text-taupe-600 outline-1 -outline-offset-1 outline-taupe-600/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6"
+                />
+              </div>
+            </div>
+
+            <div class="sm:col-span-3">
+              <label
+                for="last-name"
+                class="block text-sm/6 font-medium text-taupe-600"
+                >Last name</label
+              >
+              <div class="mt-2">
+                <input
+                  id="last-name"
+                  type="text"
+                  name="last-name"
+                  autocomplete="family-name"
+                  class="block w-full rounded-md bg-taupe-600/5 px-3 py-1.5 text-base text-taupe-600 outline-1 -outline-offset-1 outline-taupe-600/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6"
+                />
+              </div>
+            </div>
+
+            <div class="sm:col-span-4">
+              <label
+                for="email"
+                class="block text-sm/6 font-medium text-taupe-600"
+                >Email address</label
+              >
+              <div class="mt-2">
+                <input
+                  id="email"
+                  type="email"
+                  name="email"
+                  autocomplete="email"
+                  class="block w-full rounded-md bg-taupe-600/5 px-3 py-1.5 text-base text-taupe-600 outline-1 -outline-offset-1 outline-taupe-600/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6"
+                />
+              </div>
+            </div>
+
+            <div class="sm:col-span-3">
+              <label
+                for="country"
+                class="block text-sm/6 font-medium text-taupe-600"
+                >Country</label
+              >
+              <div class="mt-2 grid grid-cols-1">
+                <select
+                  id="country"
+                  name="country"
+                  autocomplete="country-name"
+                  class="col-start-1 row-start-1 w-full appearance-none rounded-md bg-taupe-600/5 py-1.5 pr-8 pl-3 text-base text-taupe-600 outline-1 -outline-offset-1 outline-taupe-600/10 *:bg-gray-800 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6"
+                >
+                  <option>United States</option>
+                  <option>Canada</option>
+                  <option>Mexico</option>
+                </select>
+                <svg
+                  viewBox="0 0 16 16"
+                  fill="currentColor"
+                  data-slot="icon"
+                  aria-hidden="true"
+                  class="pointer-events-none col-start-1 row-start-1 mr-2 size-5 self-center justify-self-end text-gray-400 sm:size-4"
+                >
+                  <path
+                    d="M4.22 6.22a.75.75 0 0 1 1.06 0L8 8.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 7.28a.75.75 0 0 1 0-1.06Z"
+                    clip-rule="evenodd"
+                    fill-rule="evenodd"
+                  />
+                </svg>
+              </div>
+            </div>
+
+            <div class="col-span-full">
+              <label
+                for="street-address"
+                class="block text-sm/6 font-medium text-taupe-600"
+                >Street address</label
+              >
+              <div class="mt-2">
+                <input
+                  id="street-address"
+                  type="text"
+                  name="street-address"
+                  autocomplete="street-address"
+                  class="block w-full rounded-md bg-taupe-600/5 px-3 py-1.5 text-base text-taupe-600 outline-1 -outline-offset-1 outline-taupe-600/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6"
+                />
+              </div>
+            </div>
+
+            <div class="sm:col-span-2 sm:col-start-1">
+              <label
+                for="city"
+                class="block text-sm/6 font-medium text-taupe-600"
+                >City</label
+              >
+              <div class="mt-2">
+                <input
+                  id="city"
+                  type="text"
+                  name="city"
+                  autocomplete="address-level2"
+                  class="block w-full rounded-md bg-taupe-600/5 px-3 py-1.5 text-base text-taupe-600 outline-1 -outline-offset-1 outline-taupe-600/10 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-indigo-500 sm:text-sm/6"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="mt-6 flex items-center justify-start gap-x-6"
+          style="padding-left: 88px"
+        >
+          <button
+            onclick="gotoconfirm()"
+            type="button"
+            style="padding: 16px; margin-top: 16px"
+            class="rounded-md text-white bg-yellow-900 w-[20vw] text-sm font-semibold text-taupe-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500"
+          >
+            submit order
+          </button>
+        </div>
+      </form>
+      <div class="max-w-6xl mx-auto p-6 flex flex-col lg:flex-row gap-6">
+        <div
+          style="padding: 16px; padding-bottom: 0"
+          class="flex-1 p-6 rounded-lg shadow"
+        >
+          <h2 class="text-2xl font-semibold mb-6" style="margin-bottom: 16px">
+            Shopping Cart
+          </h2>
+
+          <div id="cart-items" class="flex flex-col gap-6"></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      let cartItemsContainer = document.getElementById("cart-items");
+      let totalPriceElement = document.getElementById("total-price");
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      console.log(cart);
+      function renderCart() {
+        cartItemsContainer.innerHTML = "";
+
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML =
+            '<p class="text-lg text-gray-600">Your cart is empty</p>';
+          totalPriceElement.innerText = "$0";
+          return;
+        }
+
+        cart.forEach((item, index) => {
+          cartItemsContainer.innerHTML += `
+    <div class="flex flex-col md:flex-row gap-4 border-b pb-4  border-yellow-900">
+
+      <img src="${item.images[0]}" 
+        class="w-60 h-30 object-contain ">
+
+      <div class="flex-1">
+        <h3 class="text-lg font-semibold text-gray-800">${item.name}</h3>
+        <p class="text-yellow-700 font-medium mt-1">$${item.price}</p>
+         <p class="text-yellow-700 font-medium mt-1">${item.amount} items</p>
+
+        
+
+      </div>
+
+      <div class="font-semibold text-lg text-right">
+        $${item.price * item.amount}
+      </div>
+
+    </div>
+    `;
+        });
+
+        let total = cart.reduce(
+          (sum, item) => sum + item.price * item.amount,
+          0,
+        );
+        totalPriceElement.innerText = "$" + total;
+      }
+
+      renderCart();
+      function gotoconfirm() {
+        window.location.href = "confirm.html";
+      }
+    </script>
+  </body>
+</html>

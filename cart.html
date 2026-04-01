@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Cart</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+
+  <body class="bg-[url(./assets/images/bg.webp)] bg-cover bg-no-repeat">
+    <nav
+      class="px-10 py-6 items-center w-full flex justify-between gap-2"
+      style="padding: 20px 80px"
+    >
+      <div>
+        <h2
+          class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
+        >
+          LINUSI
+        </h2>
+
+        <p class="libre-bodoni-title text-taupe-600 text-sm">
+          Natural cosmatics
+        </p>
+      </div>
+      <div class="flex justify-between gap-2">
+        <a
+          href="index.html"
+          class="hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+          >Home</a
+        >
+
+        <a class="text-amber-500 libre-bodoni-title text-sm">shop</a>
+      </div>
+      <div class="flex justify-between gap-2">
+        <i
+          class="hover:text-amber-500 active:text-amber-500 fa-solid fa-magnifying-glass text-taupe-600"
+        ></i>
+        <i
+          onclick="goToCart()"
+          class="hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
+        ></i>
+      </div>
+    </nav>
+    <div style="padding: 24px 88px">
+      <div class="max-w-6xl mx-auto p-6 flex flex-col lg:flex-row gap-6">
+        <div
+          style="padding: 16px; padding-bottom: 0"
+          class="flex-1 p-6 rounded-lg shadow"
+        >
+          <h2 class="text-2xl font-semibold mb-6" style="margin-bottom: 16px">
+            Shopping Cart
+          </h2>
+
+          <div id="cart-items" class="flex flex-col gap-6"></div>
+        </div>
+
+        <div
+          style="padding: 16px"
+          class="w-full lg:w-[300px] bg-stone-200 p-6 rounded-lg shadow h-fit text-start"
+        >
+          <h3 class="text-lg font-semibold mb-4">Order Summary</h3>
+
+          <p class="text-gray-600 mb-2">Total</p>
+          <h2 id="total-price" class="text-2xl font-bold mb-6">$0</h2>
+
+          <button
+            class="w-full bg-yellow-900 hover:bg-yellow-500 text-stone-100 py-2 rounded-full text-sm font-medium transition"
+            style="padding: 8px; margin: 16px 0"
+            onclick="gotocheck()"
+          >
+            Proceed to Checkout
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="./assets/js/cart.js"></script>
+  </body>
+</html>

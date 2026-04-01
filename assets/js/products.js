@@ -1,0 +1,61 @@
+const skinCare = [
+  { id: 1, name: "Hydrating Face Cream", price: 25, amount: 1, images: ["./assets/images/skin1 5.png","./assets/images/skin11.webp","./assets/images/skin12.webp","./assets/images/skin13.webp"] },
+  { id: 2, name: "Vitamin C Serum", price: 30, amount: 1, images: ["./assets/images/skin2 5.png","./assets/images/skin21.webp","./assets/images/skin22.webp","./assets/images/skin23.webp"] },
+  { id: 3, name: "Gentle Cleanser", price: 18, amount: 1, images: ["./assets/images/skin3 5.png","./assets/images/skin31.webp","./assets/images/skin32.webp","./assets/images/skin33 1.png"] }
+];
+
+const hairCare = [
+  { id: 4, name: "Repair Shampoo", price: 20, amount: 1, images: ["./assets/images/hair1 5.png","./assets/images/hair11.webp","./assets/images/hair12.webp","./assets/images/hair13.webp"] },
+  { id: 5, name: "Hair Mask", price: 28, amount: 1, images: ["./assets/images/hair2 5.png","./assets/images/hair21.webp","./assets/images/hair22.webp","./assets/images/hair23.webp"] },
+  { id: 6, name: "Argan Oil", price: 22, amount: 1, images: ["./assets/images/hair3 5.png","./assets/images/hair31.webp","./assets/images/hair32.webp","./assets/images/hair33.webp"] }
+];
+
+const bodyCare = [
+  { id: 7, name: "Body Lotion", price: 15, amount: 1, images: ["./assets/images/body1 5.png","./assets/images/body11.webp","./assets/images/body12.webp","./assets/images/body13.webp"] },
+  { id: 8, name: "Body Scrub", price: 19, amount: 1, images: ["./assets/images/body2 5.png","./assets/images/body21.webp","./assets/images/body22.webp","./assets/images/body23.webp"] },
+  { id: 9, name: "Shower Gel", price: 12, amount: 1, images: ["./assets/images/body3 5.png","./assets/images/body31.webp","./assets/images/body32.webp","./assets/images/body33.webp"] }
+];
+const allProducts = [...skinCare, ...hairCare, ...bodyCare];
+var contain = document.getElementById("cont");
+allProducts.forEach((ele) => {
+  contain.innerHTML += `
+    <div  style="padding:16px" class="p-4 border-e border-b border-yellow-900 hover:shadow-md transition cursor-pointer">
+      <img  onclick="goToDetails(${ele.id})" src="${ele.images[0]}" class="w-full h-[250px] object-contain">
+      <div class="flex justify-between items-center mt-3">
+        <h4 class="text-stone-500 text-sm">${ele.name}</h4>
+        <h4 class="text-stone-500 text-lg">$${ele.price}</h4>
+      </div>
+      <button style="padding:8px ;margin:16px 0"
+       onclick="addToCart(${ele.id})" class="mt-3 w-full bg-yellow-900 hover:bg-yellow-500 text-stone-100 py-2 rounded-full text-sm font-medium transition">
+        Add to Cart
+      </button>
+    </div>
+  `;
+});
+function goToDetails(id){
+  const product = allProducts.find(p => p.id === id);
+  localStorage.setItem("product", JSON.stringify(product));
+  window.location.href = "productdetail.html";
+}
+function addToCart(productId){
+  const product = allProducts.find(p => p.id === productId);
+  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+  let existing = cart.find(item => item.id === product.id);
+
+  if(existing){
+    alert("This product is already in the cart!");
+  } else {
+    product.amount = 1;
+    cart.push(product);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert("Product added successfully!");
+  }
+}
+function updateCartCount(){
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+  const cartCount = document.getElementById("cart-count");
+  if(cartCount) cartCount.textContent = cart.length;
+}
+updateCartCount();
+function goToCart(){ window.location.href="./cart.html"; }

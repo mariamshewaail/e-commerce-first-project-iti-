@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Press+Start+2P&family=Zeyada&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body class="bg-[url(./assets/images/bg.webp)] bg-cover bg-no-repeat">
+    <nav
+      class="px-10 py-6 items-center w-full flex justify-between gap-2"
+      style="padding: 20px 80px"
+    >
+      <div>
+        <h2
+          class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
+        >
+          LINUSI
+        </h2>
+
+        <p class="libre-bodoni-title text-taupe-600  text-sm">
+          Natural cosmatics
+        </p>
+      </div>
+      <div class="flex justify-between gap-2 hidden lg:block ">
+        <a
+          href="#cataloge"
+          class="hover:text-amber-500   active:text-amber-500   libre-bodoni-title text-taupe-600  text-sm"
+          >Cataloge</a
+        >
+        <a
+          href="#bestseller"
+          class="hover:text-amber-500   active:text-amber-500   libre-bodoni-title text-taupe-600  text-sm"
+          >Bestseller</a
+        >
+        <a
+        href="products.html"
+          class="hover:text-amber-500   active:text-amber-500   libre-bodoni-title text-taupe-600  text-sm"
+          >shop</a
+        >
+        <a
+          href="#contact"
+          class="hover:text-amber-500   active:text-amber-500   libre-bodoni-title text-taupe-600  text-sm"
+          >Contact</a
+        >
+
+        <a href=""></a>
+      </div>
+      <div class="flex justify-between gap-2">
+        <i
+          class="hover:text-amber-500 active:text-amber-500   fa-solid fa-magnifying-glass text-taupe-600 "
+        ></i>
+        <i
+          class="hover:text-amber-500   active:text-amber-500   fa-solid fa-cart-arrow-down text-taupe-600  " onclick="goToCart()"
+        ></i>
+      </div>
+    </nav>
+
+    <!-- section2 -->
+    <section
+      style="padding: 48px 0"
+      class="  border-b border-yellow-900 hidden lg:flex justify-center "
+    >
+      <div>
+        <div class="flex items-center">
+          <img src="./assets/images/a1.webp" alt="" class="w-[20vw]" />
+          <h2
+            class="libre-bodoni-title text-taupe-600  text-3xl tracking-widest italic border-t border-b border-yellow-900 text-center"
+            style="padding: 40px 10px; height: 60%"
+          >
+            NATURAL COSMETICS
+          </h2>
+        </div>
+        <div class="flex">
+          <div
+            style="margin: 40px 0; padding: 8px 0; height: 100%"
+            class="border-t border-s border-b border-yellow-900 mt-2 w-[20vw]"
+          >
+            <h2
+              class="libre-bodoni-title text-taupe-600  text-xl tracking-widest italic text-center"
+            >
+              99%
+            </h2>
+            <h2
+              class="libre-bodoni-title text-taupe-600  text-lg tracking-widest italic text-center"
+            >
+              natural integration
+            </h2>
+          </div>
+          <h2
+            class="libre-bodoni-title text-taupe-600  text-8xl tracking-widest italic font-semibold"
+            style="padding-top: 38px"
+          >
+            LINUSI
+          </h2>
+        </div>
+      </div>
+      <img src="./assets/images/a2.webp" alt="" class="w-[20vw]" />
+    </section>
+
+ <!-- <section
+      style="padding: 48px 0"
+      class=" hidden lg:block border-b border-yellow-900 flex justify-center"
+    >
+      <div>
+        <div class="flex items-center">
+          <img src="./assets/images/a1.webp" alt="" class="w-[20vw]" />
+          <h2
+            class="libre-bodoni-title text-taupe-600  text-3xl tracking-widest italic border-t border-b border-yellow-900 text-center"
+            style="padding: 40px 10px; height: 60%"
+          >
+            NATURAL COSMETICS
+          </h2>
+        </div>
+        <div class="flex">
+          <div
+            style="margin: 40px 0; padding: 8px 0; height: 100%"
+            class="border-t border-s border-b border-yellow-900 mt-2 w-[20vw]"
+          >
+            <h2
+              class="libre-bodoni-title text-taupe-600  text-xl tracking-widest italic text-center"
+            >
+              99%
+            </h2>
+            <h2
+              class="libre-bodoni-title text-taupe-600  text-lg tracking-widest italic text-center"
+            >
+              natural integration
+            </h2>
+          </div>
+          <h2
+            class="libre-bodoni-title text-taupe-600  text-8xl tracking-widest italic font-semibold"
+            style="padding-top: 38px"
+          >
+            LINUSI
+          </h2>
+        </div>
+      </div>
+      <img src="./assets/images/a2.webp" alt="" class="w-[20vw]" />
+    </section> -->
+
+
+<header style="padding: 48px 24px" class="border-b border-yellow-900 block lg:hidden">
+    <img src="./assets/images/a2.webp" alt="" class="w-full h-[150px]" />
+   
+        <h2
+          class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
+        style="padding: 8px 0;"
+          >
+          LINUSI
+        </h2>
+
+        <p class="libre-bodoni-title text-taupe-600  text-sm">
+          Natural cosmatics
+        </p>
+      
+  </header>
+
+
+
+
+    <!-- section3 -->
+    <section
+      id="cataloge"
+      style="padding: 0; padding-bottom: 48px"
+      class="flex justify-center"
+    >
+      <img
+        id="1"
+        src="./assets/images/b.webp"
+        alt=""
+        class="w-[10vw] h-[150px]"
+        style="margin-top: 78px"
+      />
+      <div class="w-[40vw]">
+        <h3
+          class="text-sm text-taupe-600  text-center"
+          style="padding-top: 48px; padding-bottom: 10px"
+        >
+          cataloge
+        </h3>
+        <h2
+          onmouseenter="changephoto('face')"
+          class="text-center text-taupe-600  text-2xl hover:text-amber-500   active:text-amber-500   border-t border-b border-yellow-900"
+          style="padding: 20px 0"
+        >
+          FACE
+        </h2>
+        <h2
+          onmouseenter="changephoto('hair')"
+          class="text-center text-taupe-600  text-2xl hover:text-amber-500   active:text-amber-500   border-b border-yellow-900"
+          style="padding: 20px 0"
+        >
+          HAiR
+        </h2>
+        <h2
+          onmouseenter="changephoto('body')"
+          class="text-center text-taupe-600  text-2xl hover:text-amber-500   active:text-amber-500   border-b border-yellow-900"
+          style="padding: 20px 0"
+        >
+          BODY
+        </h2>
+      </div>
+      <img id="2" src="./assets/images/a3.webp" alt="" class="w-[10vw]" />
+    </section>
+    <!-- section4 -->
+    <section id="bestseller" style="padding-left: 88px; padding-bottom: 48px">
+      <div class="flex items-center">
+        <h3
+          class="text-center text-taupe-600  text-2xl hover:text-amber-500   active:text-amber-500  "
+          style="padding: 20px 8px"
+        >
+          BEST SELLERS
+        </h3>
+        <i class="fa-regular fa-star text-taupe-600  text-3xl"></i>
+        <hr class="flex-1 border-yellow-900" />
+      </div>
+      <div
+        id="products"
+        class="grid grid-cols-1  xl:grid-cols-3 gap-6"
+        style="padding: 48px 88px"
+      ></div>
+      <div
+        id="products2"
+        class="grid grid-cols-1  xl:grid-cols-3 gap-6"
+        style="padding: 0 88px"
+      ></div>
+    </section>
+    <!-- 
+    secton5 -->
+    <section
+      id="contact"
+      class="relative bg-[url('./assets/images/a2.webp')] bg-cover bg-no-repeat w-full h-[650px] flex items-center justify-center"
+    >
+      <div class="absolute inset-0 bg-black/80"></div>
+
+      <div
+        class="relative z-10 flex flex-col items-center justify-center text-center w-full px-6 lg:px-0"
+      >
+        <h2
+          class="text-white libre-bodoni-title text-3xl md:text-4xl font-medium mb-8 max-w-2xl"
+        >
+          SIGN UP TO GET 15% OFF YOUR ORDER
+        </h2>
+
+        <div
+          class="w-full max-w-sm bg-white/10 backdrop-blur-md rounded-xl p-6"
+          style="padding: 16px; margin-top: 32px"
+        >
+          <h2
+            style="padding-bottom: 16px"
+            class="text-center text-white text-xl font-bold mb-6"
+          >
+            create your account
+          </h2>
+
+          <form action="#" method="POST" class="space-y-4">
+            <div style="text-align: start; margin-bottom: 16px">
+              <label for="email" class="block text-sm font-medium text-gray-100"
+                >Email address</label
+              >
+              <input
+                id="email"
+                type="email"
+                name="email"
+                required
+                autocomplete="email"
+                class="mt-1 block w-full rounded-md bg-white/10 px-3 py-2 text-white placeholder-gray-400 focus:ring-indigo-500 focus:border-indigo-500"
+              />
+            </div>
+            <div style="text-align: start; margin-bottom: 16px">
+              <label
+                for="password"
+                class="block text-sm font-medium text-gray-100"
+                >password</label
+              >
+              <input
+                id="password"
+                type="password"
+                name="password"
+                required
+                autocomplete="password"
+                class="mt-1 block w-full rounded-md bg-white/10 px-3 py-2 text-white placeholder-gray-400 focus:ring-indigo-500 focus:border-indigo-500"
+              />
+            </div>
+
+            <div style="text-align: start; margin-bottom: 16px">
+              <label
+                for="confirm password"
+                class="block text-sm font-medium text-gray-100"
+              >
+                confirm Password</label
+              >
+              <input
+                id="password"
+                type="password"
+                name="password"
+                required
+                autocomplete="current-password"
+                class="mt-1 block w-full rounded-md bg-white/10 px-3 py-2 text-white placeholder-gray-400 focus:ring-indigo-500 focus:border-indigo-500"
+              />
+              <div class="text-right mt-1">
+                <a
+                  href="#"
+                  class="text-taupe-600  hover:text-amber-500   text-sm font-semibold"
+                  >Forgot password?</a
+                >
+              </div>
+            </div>
+
+            <button
+              style="padding: 16px"
+              type="submit"
+              class="hover:bg-yellow-900 w-full text-white py-2 bg-stone-500 border border-yellow-900 mt-2"
+            >
+             sign up
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer style="padding: 48px 88px" class="flex">
+      <div >
+        <div
+          class=" border-b text-center text-taupe-600  w-[20vw]"
+          style="padding-bottom: 16px"
+        >
+          <h2
+            class="libre-bodoni-title text-taupe-600  font-semibold text-xl tracking-widest"
+          >
+            LINUSI
+          </h2>
+
+          <p class="libre-bodoni-title text-taupe-600  text-sm">
+            Natural cosmatics
+          </p>
+        </div>
+        <div class="flex justify-center w-[20vw]" style="padding-top: 16px">
+          <i
+            class="fa-brands fa-twitter text-taupe-600  text-lg"
+            style="margin-right: 8px"
+          ></i>
+          <i
+            class="fa-brands fa-facebook-f text-taupe-600  text-lg"
+            style="margin-right: 8px"
+          ></i>
+          <i class="fa-brands fa-instagram text-taupe-600  text-lg"></i>
+        </div>
+      </div>
+     <div class="hidden xl:block xl:w-[20vw] text-center">
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          cosmatecs
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          face
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          hair
+        </h2>
+        <h2 class="libre-bodoni-title text-taupe-600  text-sm">body</h2>
+      </div>
+     <div class="hidden xl:block xl:w-[20vw] text-center">
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          document
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          privacy policy
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          user agreement
+        </h2>
+        <h2 class="libre-bodoni-title text-taupe-600  text-sm">contact</h2>
+      </div>
+      <div class=" hidden xl-block w-[20vw] text-center">
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          help
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          delivery
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          exchange refund
+        </h2>
+        <h2 class="libre-bodoni-title text-taupe-600  text-sm">my account</h2>
+      </div>
+
+  <div class="hidden xl:block xl:w-[20vw] text-center">
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          contacts
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          +44(0) 587999
+        </h2>
+        <h2
+          style="margin-bottom: 16px"
+          class="libre-bodoni-title text-taupe-600  text-sm"
+        >
+          251b baker street
+        </h2>
+        <h2 class="libre-bodoni-title text-taupe-600  text-sm">
+          my inuis@gmail.com
+        </h2>
+      </div>
+    </footer>
+
+    <script src="./assets/js/index.js"></script>
+  </body>
+</html>
