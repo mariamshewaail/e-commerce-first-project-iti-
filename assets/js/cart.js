@@ -77,6 +77,24 @@
         renderCart();
       }
       function gotocheck() {
-        window.location.href = "./checkout.html";
+            if (cart.length === 0) {
+               showMessage("cart is empty", "error");
+            }
+       else {window.location.href = "./checkout.html";}
       }
+      function showMessage(text, type = "success") {
+  const message = document.getElementById("message");
+  message.textContent = text;
+
+  if (type === "success") message.className = "fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-100 transition-opacity duration-300 z-50";
+  else if (type === "error") message.className = "fixed top-5 right-5 bg-red-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-100 transition-opacity duration-300 z-50";
+
+
+  setTimeout(() => {
+    message.className = message.className.replace("opacity-100", "opacity-0");
+  }, 3000);
+}
+      function goToCart(){ window.location.href="./cart.html"; }
       renderCart();
+      
+

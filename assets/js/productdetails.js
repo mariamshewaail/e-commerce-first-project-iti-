@@ -90,16 +90,27 @@ function addToCart(productId){
   let existing = cart.find(item => item.id === product.id);
 
   if(existing){
-    alert("This product is already in the cart!");
+           showMessage("cart is empty", "error");
   } else {
     product.amount = 1;
     cart.push(product);
     localStorage.setItem("cart", JSON.stringify(cart));
     updateCartCount();
-    alert("Product added successfully!");
+    showMessage("Product added successfully!", "success");
   }
 }
+function showMessage(text, type = "success") {
+  const message = document.getElementById("message");
+  message.textContent = text;
 
+  if (type === "success") message.className = "fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-100 transition-opacity duration-300 z-50";
+  else if (type === "error") message.className = "fixed top-5 right-5 bg-red-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-100 transition-opacity duration-300 z-50";
+
+
+  setTimeout(() => {
+    message.className = message.className.replace("opacity-100", "opacity-0");
+  }, 3000);
+}
 function updateCartCount(){
   const cart = JSON.parse(localStorage.getItem("cart")) || [];
   const cartCount = document.getElementById("cart-count");

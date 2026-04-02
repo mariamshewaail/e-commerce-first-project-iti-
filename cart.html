@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
 
-  <body class="bg-[url(./assets/images/bg.webp)] bg-cover bg-no-repeat">
+  <body class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat">
     <nav
       class="px-10 py-6 items-center w-full flex justify-between gap-2"
       style="padding: 20px 80px"
@@ -39,15 +39,16 @@
         <a class="text-amber-500 libre-bodoni-title text-sm">shop</a>
       </div>
       <div class="flex justify-between gap-2">
-        <i
-          class="hover:text-amber-500 active:text-amber-500 fa-solid fa-magnifying-glass text-taupe-600"
-        ></i>
+       
         <i
           onclick="goToCart()"
           class="hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
         ></i>
       </div>
     </nav>
+    <div id="message" class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50">
+  Message here
+</div>
     <div style="padding: 24px 88px">
       <div class="max-w-6xl mx-auto p-6 flex flex-col lg:flex-row gap-6">
         <div
