@@ -59,15 +59,22 @@ function addToCart(productId){
   let existing = cart.find(item => item.id === product.id);
 
   if(existing){
-     showMessage("This product is already in the cart!", "error");
+   showMessage("This product is already in the cart!", "error");
   } else {
     product.amount = 1;
     cart.push(product);
     localStorage.setItem("cart", JSON.stringify(cart));
     updateCartCount();
-  showMessage("Product added successfully!", "success");
+    showMessage("Product added successfully!", "success");
   }
 }
+function updateCartCount(){
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+  const cartCount = document.getElementById("cart-count");
+  if(cartCount) cartCount.textContent = cart.length;
+}
+updateCartCount();
+function goToCart(){ window.location.href="./cart.html"; }
 function showMessage(text, type = "success") {
   const message = document.getElementById("message");
   message.textContent = text;
@@ -80,10 +87,3 @@ function showMessage(text, type = "success") {
     message.className = message.className.replace("opacity-100", "opacity-0");
   }, 3000);
 }
-function goToCart(){ window.location.href="./cart.html"; }
-function updateCartCount(){
-  const cart = JSON.parse(localStorage.getItem("cart")) || [];
-  const cartCount = document.getElementById("cart-count");
-  if(cartCount) cartCount.textContent = cart.length;
-}
-updateCartCount();

@@ -20,28 +20,50 @@
   <body
     class="bg-[url(./assets/images/bg.webp)] bg-cover bg-no-repeat min-h-screen"
   >
-    <nav class="flex justify-between items-center px-4 lg:px-20 py-5">
-      <div>
-        <h2 class="text-taupe-600 font-semibold text-lg lg:text-xl">LINUSI</h2>
-        <p class="text-taupe-600 text-xs lg:text-sm">Natural cosmetics</p>
+      <nav
+      class="px-4 py-4 lg:px-20 flex justify-between items-center w-full relative"
+    >
+      <div class="flex-shrink-0">
+        <h2
+          class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
+        >
+          LINUSI
+        </h2>
+        <p class="libre-bodoni-title text-taupe-600 text-sm">
+          Natural cosmetics
+        </p>
       </div>
 
-      <div class="flex gap-4 text-sm">
-        <a href="index.html" class="hover:text-amber-500">Home</a>
-        <a class="text-amber-500">Shop</a>
+      <div class="flex items-center gap-4 z-50">
+        <a
+          href="index.html"
+          class="px-3 py-1 transition-colors duration-300 hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+        >
+          Home
+        </a>
+
+        <a
+          href="products.html"
+          class="px-3 py-1 transition-colors duration-300 hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+        >
+          Shop
+        </a>
       </div>
 
-      <div class="flex gap-4">
-     
+      <div class="flex items-center">
         <i
           onclick="goToCart()"
-          class="fa-solid fa-cart-arrow-down cursor-pointer"
-        ></i>
+          class="cursor-pointer hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
+        >
+        </i>
       </div>
     </nav>
-  <div id="message" class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50">
-  Message here
-</div>
+    <div
+      id="message"
+      class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50"
+     style="pointer-events: none">
+      Message here
+    </div>
     <div id="details" class="w-full text-center px-4 lg:px-20 py-10"></div>
 
     <div class="flex items-center gap-3 px-4 lg:px-20">

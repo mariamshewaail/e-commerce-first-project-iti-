@@ -4,57 +4,65 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Bodoni:ital,wght@0,400..700;1,400..700&family=Press+Start+2P&family=Zeyada&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Libre+Bodoni&display=swap"
       rel="stylesheet"
     />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-
-    <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
 
-  <body class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat">
-    <nav
-      class="px-10 py-6 items-center w-full flex justify-between gap-2"
-      style="padding: 20px 80px"
+  <body
+    class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat"
+  >
+   <nav
+      class="px-4 py-4 lg:px-20 flex justify-between items-center w-full relative"
     >
-      <div>
+      <div class="flex-shrink-0">
         <h2
           class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
         >
           LINUSI
         </h2>
-
         <p class="libre-bodoni-title text-taupe-600 text-sm">
-          Natural cosmatics
+          Natural cosmetics
         </p>
       </div>
-      <div class="flex justify-between gap-2">
+
+      <div class="flex items-center gap-4 z-50">
         <a
           href="index.html"
-          class="hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
-          >Home</a
+          class="px-3 py-1 transition-colors duration-300 hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
         >
+          Home
+        </a>
 
-        <a class="text-amber-500 libre-bodoni-title text-sm">shop</a>
+        <a
+          href="products.html"
+          class="px-3 py-1 transition-colors duration-300 hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+        >
+          Shop
+        </a>
       </div>
-      <div class="flex justify-between gap-2">
-       
+
+      <div class="flex items-center">
         <i
           onclick="goToCart()"
-          class="hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
-        ></i>
+          class="cursor-pointer hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
+        >
+        </i>
       </div>
     </nav>
-    <div id="message" class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50">
-  Message here
-</div>
+    <div
+      id="message"
+      class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50"
+     style="pointer-events: none">
+      Message here
+    </div>
     <div
       id="cont"
       class="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-6"

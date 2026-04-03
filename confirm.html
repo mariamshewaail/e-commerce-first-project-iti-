@@ -5,34 +5,57 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Order Confirmation</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Bodoni&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-    <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
-  <body class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat"
-    style="height: 100%;">
-    <nav class="px-10 py-6 flex justify-between items-center">
-      <div>
+  <body
+    class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat"
+    style="height: 100%"
+  >
+    <nav
+      class="px-4 py-4 lg:px-20 flex justify-between items-center w-full relative"
+    >
+      <div class="flex-shrink-0">
         <h2
           class="libre-bodoni-title text-taupe-600 font-semibold text-xl tracking-widest"
         >
           LINUSI
         </h2>
         <p class="libre-bodoni-title text-taupe-600 text-sm">
-          Natural cosmatics
+          Natural cosmetics
         </p>
       </div>
-      <div class="flex gap-4">
+
+      <div class="flex items-center gap-4 z-50">
         <a
           href="index.html"
-          class="hover:text-amber-500 text-taupe-600 text-sm libre-bodoni-title"
-          >Home</a
+          class="px-3 py-1 transition-colors duration-300 hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
         >
-        <a class="text-amber-500 text-sm libre-bodoni-title">Shop</a>
+          Home
+        </a>
+
+        <a
+          href="products.html"
+          class="px-3 py-1 transition-colors duration-300 hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+        >
+          Shop
+        </a>
       </div>
-     
+
+      <div class="flex items-center">
+        <i
+          onclick="goToCart()"
+          class="cursor-pointer hover:text-amber-500 active:text-amber-500 fa-solid fa-cart-arrow-down text-taupe-600"
+        >
+        </i>
+      </div>
     </nav>
 
     <div class="flex items-center justify-center h-[80vh]">
