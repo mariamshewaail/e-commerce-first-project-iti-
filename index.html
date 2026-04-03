@@ -17,37 +17,67 @@
     />
   </head>
 
-  <body class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat">
-    <!-- NAVBAR -->
-    <nav class="flex justify-between items-center px-4 lg:px-20 py-5">
+  <body
+    class="min-h-screen flex flex-col bg-[url(./assets/images/bg.webp)] bg-cover bg-center bg-no-repeat"
+  >
+    <nav class="px-6 py-4 flex items-center justify-between lg:hidden">
       <div>
-        <h2 class="text-taupe-600 font-semibold text-lg lg:text-xl">LINUSI</h2>
-        <p class="text-taupe-600 text-xs lg:text-sm">Natural cosmetics</p>
+        <h2 class="text-taupe-600 font-semibold text-lg tracking-widest">
+          LINUSI
+        </h2>
+        <p class="text-taupe-600 text-xs">Natural cosmetics</p>
+      </div>
+      <div class="flex justify-between gap-2">
+        <a
+          href="index.html"
+          class="hover:text-amber-500 active:text-amber-500 libre-bodoni-title text-taupe-600 text-sm"
+          >Home</a
+        >
+
+        <a
+          href="products.html"
+          class="hover:text-amber-500 text-taupe-600 active:text-amber-500 libre-bodoni-title text-sm"
+          >shop</a
+        >
+      </div>
+      <div>
+        <i
+          onclick="goToCart()"
+          class="fa-solid fa-cart-arrow-down cursor-pointer hover:text-amber-500"
+        ></i>
+      </div>
+    </nav>
+
+    <nav class="hidden lg:flex justify-between items-center px-20 py-5">
+      <div>
+        <h2 class="text-taupe-600 font-semibold text-xl">LINUSI</h2>
+        <p class="text-taupe-600 text-sm">Natural cosmetics</p>
       </div>
 
-      <div class="hidden lg:flex gap-6 text-sm">
+      <div class="flex gap-8 text-sm">
         <a href="#cataloge" class="hover:text-amber-500">Cataloge</a>
         <a href="#bestseller" class="hover:text-amber-500">Bestseller</a>
         <a href="products.html" class="hover:text-amber-500">Shop</a>
         <a href="#contact" class="hover:text-amber-500">Contact</a>
       </div>
 
-      <div class="flex gap-4">
- 
-        <i class="fa-solid fa-cart-arrow-down cursor-pointer" 
-            onclick="goToCart()
-            "></i>
+      <div>
+        <i
+          class="fa-solid fa-cart-arrow-down cursor-pointer hover:text-amber-500"
+          onclick="goToCart()"
+        ></i>
       </div>
     </nav>
 
-    <!-- HERO -->
     <section
       class="hidden lg:flex justify-center items-center border-b border-yellow-900 py-12 px-6"
     >
       <img src="./assets/images/a1.webp" class="w-[20vw]" />
 
       <div class="mx-6 text-center">
-        <h2 class="text-3xl border-y border-yellow-900 py-6 italic text-taupe-600">
+        <h2
+          class="text-3xl border-y border-yellow-900 py-6 italic text-taupe-600"
+        >
           NATURAL COSMETICS
         </h2>
         <h1 class="text-6xl font-bold mt-4 text-taupe-600">LINUSI</h1>
@@ -56,7 +86,6 @@
       <img src="./assets/images/a2.webp" class="w-[20vw]" />
     </section>
 
-    <!-- MOBILE HERO -->
     <header class="lg:hidden px-4 py-6 border-b border-yellow-900">
       <img
         src="./assets/images/a2.webp"
@@ -81,19 +110,19 @@
         <h3 class="text-sm mb-4 text-taupe-600">cataloge</h3>
 
         <h2
-          onclick="changephoto('face')"
+          onmouseenter="changephoto('face')"
           class="border-y py-4 text-xl hover:text-amber-500 text-taupe-600"
         >
           FACE
         </h2>
         <h2
-          onclick="changephoto('hair')"
+          onmouseenter="changephoto('hair')"
           class="border-b py-4 text-xl hover:text-amber-500 text-taupe-600"
         >
           HAIR
         </h2>
         <h2
-          onclick="changephoto('body')"
+          onmouseenter="changephoto('body')"
           class="border-b py-4 text-xl hover:text-amber-500 text-taupe-600"
         >
           BODY
@@ -108,9 +137,12 @@
     </section>
 
     <!-- BEST SELLER -->
-       <div id="message" class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50">
-  Message here
-</div>
+    <div
+      id="message"
+      class="fixed top-5 right-5 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg opacity-0 transition-opacity duration-300 z-50"
+    >
+      Message here
+    </div>
     <section id="bestseller" class="px-4 lg:px-20 py-10">
       <div class="flex items-center gap-3 mb-6">
         <h3 class="text-xl text-taupe-600">BEST SELLERS</h3>
@@ -122,7 +154,6 @@
         id="products"
         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
       ></div>
-     
     </section>
 
     <!-- CONTACT -->

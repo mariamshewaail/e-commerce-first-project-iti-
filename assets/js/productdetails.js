@@ -90,7 +90,7 @@ function addToCart(productId){
   let existing = cart.find(item => item.id === product.id);
 
   if(existing){
-           showMessage("cart is empty", "error");
+           showMessage("This product is already in the cart!", "error");
   } else {
     product.amount = 1;
     cart.push(product);

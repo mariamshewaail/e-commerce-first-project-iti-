@@ -81,3 +81,9 @@ function showMessage(text, type = "success") {
   }, 3000);
 }
 function goToCart(){ window.location.href="./cart.html"; }
+function updateCartCount(){
+  const cart = JSON.parse(localStorage.getItem("cart")) || [];
+  const cartCount = document.getElementById("cart-count");
+  if(cartCount) cartCount.textContent = cart.length;
+}
+updateCartCount();
